@@ -30,14 +30,19 @@
     with the app version and, from a journey, the journey's legs. Re-check against the code before every release.
   11 Nov 2026: added Rail Data Marketplace (api1.raildata.org.uk, National Rail departures, built 7 Nov; three-letter
   station codes only), matching the in-app Privacy overview dated 7 Nov.
+  24 Dec 2026 (version 1.1): Google AdMob banners on Lines and a station, GoogleMobileAds 13.11.0 + UserMessagingPlatform
+  3.1.0. Checked in code: every request carries npa=1, no App Tracking Transparency prompt, no location passed to the SDK.
+  SDK 13.12.0 starts collecting coarse device location by default (coarseLocationCollectionEnabled), so the package is pinned
+  to exactly 13.11.0; switch that off before updating it, or this page becomes untrue.
   -->
   <h1>Privacy Policy — London Tube AI for iPhone and iPad</h1>
 
-  <p>Last updated: 13 November 2026</p>
+  <p>Last updated: 24 December 2026</p>
 
   <p>
-    <strong>The short version.</strong> London Tube AI for iPhone and iPad has no accounts, no advertising, no analytics and no crash-reporting service, and it does not track you.
-    It sends only what a feature needs to the transport and weather services that answer it, and everything it remembers stays on your device.
+    <strong>The short version.</strong> London Tube AI for iPhone and iPad has no accounts, and it does not track you across other companies' apps or websites. We run no analytics and no crash-reporting service of our own.
+    From version 1.1 the app shows a Google AdMob banner on two screens, Lines and a station; ads are never personalised, and in the UK, the EEA and Switzerland Google's consent form asks you first.
+    Apart from ads, it sends only what a feature needs to the transport and weather services that answer it, and what it remembers about your journeys stays on your device.
     We do not run a server, so we receive nothing from the app. The only personal data we ever receive is an email you choose to send us.
     This page covers the iPhone and iPad app. The Android app has its own <a href="privacy.html">privacy policy</a>.
   </p>
@@ -80,10 +85,21 @@
     "Add to calendar" opens Apple's own event editor with the journey filled in; the app cannot read your calendar.
   </p>
 
+  <h3>Ads (from version 1.1)</h3>
+  <p>
+    A banner ad from Google AdMob can appear at the foot of two screens: Lines and a station. There are no ads on the map, on a route, during a journey you are tracking, in Settings, in notifications or in widgets, and no full-screen or video ads.
+    When a banner is requested, Google receives your IP address (from which it can estimate a general location), basic device and app information including app performance and crash information, and an identifier its software creates for this app. It also records which ads are shown and tapped.
+    Google uses this to show, measure and limit ads, to prevent fraud and to improve its own service.
+  </p>
+  <p>
+    Every request asks for non-personalised ads. The app never asks for permission to track you, so it cannot read Apple's advertising identifier. It does not give Google your location from the location permission, your journeys or anything you have saved.
+    In the UK, the EEA and Switzerland, Google's consent form is shown before the first ad is requested. You can change your choice in Settings → Ad privacy choices, which appears after a screen with ads has been opened.
+  </p>
+
   <h3>Optional tips</h3>
   <p>
     You can choose to leave a tip from Settings. Apple processes the payment under its own terms;
-    the app receives only Apple's confirmation that the tip completed, and does not store, send or share any payment or purchase details. A tip unlocks nothing.
+    the app receives only Apple's confirmation that the tip completed, and does not store, send or share any payment or purchase details. A tip unlocks nothing and removes no ads.
     We do not receive your name or payment details from Apple. Refunds are handled by Apple at
     <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.
   </p>
@@ -106,6 +122,10 @@
       <strong>MET Norway</strong> (the Norwegian Meteorological Institute) — the weather on the Home screen. The request uses a fixed London-area location, not your device location.
       As MET Norway requires, the request names the app, its version and our contact address; it carries nothing about you.
       <a href="https://api.met.no/doc/TermsOfService">MET Norway terms</a>.
+    </li>
+    <li>
+      <strong>Google AdMob</strong> (with Google's User Messaging Platform), from version 1.1 — the banner ads described in section 2, and the record of your ad consent choice.
+      <a href="https://policies.google.com/technologies/ads">How Google uses information in ads</a>.
     </li>
     <li>
       <strong>Apple</strong> — maps are drawn with Apple MapKit, tips are processed by Apple's In-App Purchase, and app ratings use Apple's standard review prompt.
@@ -132,8 +152,8 @@
   <h2>6. What the app does not do</h2>
   <ul>
     <li>No accounts or sign-in.</li>
-    <li>No advertising, no advertising identifier, no tracking across apps or websites.</li>
-    <li>No analytics or crash-reporting service.</li>
+    <li>No personalised ads, no access to Apple's advertising identifier, no tracking across apps or websites.</li>
+    <li>No analytics or crash-reporting service of our own.</li>
     <li>No subscriptions, and nothing locked behind a payment.</li>
     <li>No sale or sharing of personal data with data brokers.</li>
   </ul>
@@ -142,6 +162,7 @@
   <p>
     You have the right to access your personal data, to have it corrected or erased, to restrict or object to its use, to data portability, and to withdraw consent at any time.
     Because the app has no accounts and we operate no servers, the only personal data we can hold about you is an email you sent us; ask and we will send you a copy or delete it.
+    Where the law requires it, ads rest on the consent you give in Google's form, which you can withdraw at any time; elsewhere they rest on our legitimate interest in covering the app's running costs. Data Google receives for ads is kept under Google's own policies.
     Deleting the app's data, or the app, erases everything it kept on your device immediately.
     For any question, email us and we will respond within one month.
   </p>
