@@ -98,13 +98,13 @@
   <h1>Privacy Policy</h1>
   <p class="meta">
     London Tube AI (also published as AI Tube Navigator)<br />
-    Last updated: 19 December 2026
+    Last updated: 25 December 2026
   </p>
 
   <div class="callout">
     <p><strong>The short version.</strong> London Tube AI has no accounts and no sign-up, and no feature is locked behind a payment. We operate no server that receives or stores your data. Your journeys, favourites and history stay on your phone.</p>
     <p>The app's own analytics and crash reporting are switched <strong>off by default</strong> — nothing is collected unless you turn it on. From version 1.14.0 the app shows a Google AdMob banner on two screens (Lines and a station's departures). In the UK, the EEA and Switzerland, Google's consent form asks you first. You can also give an optional tip through Google Play; a tip unlocks nothing. We do not sell your data and we never share it with data brokers.</p>
-    <p>To work, the app sends your coordinates to Transport for London, MET Norway and Google Maps at the moment a feature needs them. None of them receive your name or a record of your movements.</p>
+    <p>To work, the app sends your coordinates to Transport for London, MET Norway and Google Maps at the moment a feature needs them. Outside London, the Nearby tab also sends a rounded area around you to the Bus Open Data Service. None of them receive your name or a record of your movements.</p>
   </div>
 
   <h2>1. Who we are</h2>
@@ -133,13 +133,15 @@
 
   <p>During a live journey the app runs a foreground service with location access, so it can keep counting stops while your screen is off or you are using another app. It runs only while a journey is active, it displays a persistent notification for the entire time it is running, and you can stop it at any point. The app does <strong>not</strong> request background location permission and cannot access your location when no journey is running.</p>
 
-  <p>We never store your location, because we have nowhere to store it.</p>
+  <p>We operate no server, so we never receive or store your location. If you plan a journey from your location, the app saves that starting point, with its coordinates, in the journey history on your phone. It is left out of Android backup, and clearing the app's storage or uninstalling deletes it.</p>
 
   <h3>Analytics, crash reporting and performance monitoring</h3>
 
   <p>These are <strong>switched off by default</strong>. Nothing is collected unless you turn them on in the app's privacy settings, and you can turn them off again at any time.</p>
 
   <p>When you enable them, Firebase collects screen views, feature usage, route planning events, crash logs, diagnostics, app performance metrics, and a randomly generated app instance identifier. They do not collect your name, email address, phone number, or contacts.</p>
+
+  <p>Usage events can include the station or line you used. If you turn on both analytics and crash reports, Firebase attaches your recent usage events to a crash report, so a report can show, for example, a station or line you had just opened.</p>
 
   <h3>Personalisation</h3>
 
@@ -175,8 +177,8 @@
     <tbody>
       <tr>
         <td><a href="https://tfl.gov.uk/corporate/privacy-and-cookies/" rel="noopener">Transport for London</a></td>
-        <td>Your coordinates when you search for nearby stops; the stations you are travelling between when you plan a journey</td>
-        <td>To return nearby stops, routes, live arrivals and line status</td>
+        <td>Your coordinates when you search for nearby stops or plan a journey from your location; the stations you are travelling between, or the coordinates of a place you choose; the text you type to find a station, place or postcode</td>
+        <td>To return nearby stops, search results, routes, live arrivals and line status</td>
       </tr>
       <tr>
         <td><a href="https://www.met.no/en/About-us/privacy" rel="noopener">MET Norway</a> (Norwegian Meteorological Institute)</td>
@@ -190,8 +192,8 @@
       </tr>
       <tr>
         <td><a href="https://www.gov.uk/government/organisations/department-for-transport" rel="noopener">Bus Open Data Service</a> (Department for Transport)</td>
-        <td>A rounded box covering the area of map currently on screen, snapped to roughly a 700&nbsp;m grid &mdash; <strong>not your position</strong>, and no device or account identifier</td>
-        <td>To return live bus positions while the bus layer is switched on</td>
+        <td>A box snapped to roughly a 700&nbsp;m grid: the area of map on screen or, on the Nearby tab outside London, an area about 3&nbsp;km wide around you. Never your exact position, and no device or account identifier</td>
+        <td>To return live bus positions, on the map while the bus layer is switched on, and on the Nearby tab outside London</td>
       </tr>
       <tr>
         <td><a href="https://www.raildeliverygroup.com/privacy-notice.html" rel="noopener">Rail Data Marketplace</a> (Rail Delivery Group)</td>
@@ -222,7 +224,7 @@
   </table>
   </div>
 
-  <p><strong>A note on the bus layer.</strong> Live bus positions come from the Department for Transport&rsquo;s Bus Open Data Service. To ask for them, the app sends the area of map you are looking at &mdash; not where you are. That area is rounded to a grid of roughly 700&nbsp;metres before it is sent, so it does not describe your position even approximately, and it is sent only while the bus layer is on and the map is visible. If you never turn the bus layer on, nothing is sent to this service at all.</p>
+  <p><strong>A note on the bus layer.</strong> Live bus positions come from the Department for Transport&rsquo;s Bus Open Data Service. The app asks for them in two places. On the map, it sends the area you are looking at, not where you are, and only while the bus layer is on and the map is visible. On the Nearby tab, when you are outside London, it sends an area about 3&nbsp;km wide around you so it can list the buses near you; this happens even if the bus layer is off. Both areas are rounded to a grid of roughly 700&nbsp;metres before they are sent. The Nearby area shows roughly where you are, but not your exact position. If you do not give the app location permission, no area around you is sent.</p>
 
   <h3>Components that ship as part of Firebase</h3>
 
